@@ -1,0 +1,21 @@
+# Browser API Testing Configuration
+# Adjust these settings for your testing environment.
+
+browser:
+  type: chromium         # chromium, firefox, or webkit
+  headless: true
+
+context:
+  base_url: "https://jsonplaceholder.typicode.com"
+  ignore_https_errors: false
+  viewport:
+    width: 1280
+    height: 720
+  extra_http_headers:
+    Accept: "application/json"
+
+timeouts:
+  default: "10s"
+  api_request: "30s"
+  navigation: "15s"
+  network_idle: "5s"
